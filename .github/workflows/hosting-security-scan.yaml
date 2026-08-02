@@ -27,7 +27,7 @@ jobs:
         with:
           script: |
             const response = await fetch(
-              'https://raw.githubusercontent.com/mawinter69/rpu2/main/.github/security-scan-intro.md'
+              'https://raw.githubusercontent.com/mawinter69/rpu2/master/.github/security-scan-intro.md'
             );
             const body = await response.text();
             await github.rest.issues.createComment({
