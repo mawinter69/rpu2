@@ -19,7 +19,8 @@ Security team only:
 Anyone:
 <ul>
     <li><code>/request-security-scan</code> => the findings from the <a href="https://www.jenkins.io/redirect/jenkins-security-scan/" rel="nofollow">Jenkins Security Scan</a> were corrected, this command will re-scan your repository :mag:.</li>
-    <li><code>/audit-review</code> => the findings from the audit were corrected, this command will ping the security team to review the findings :eyes:.\n    It's only applicable when the previous audit required changes.</li>
+    <li><code>/audit-review</code> => the findings from the audit were corrected, this command will ping the security team to review the findings :eyes:.
+    It's only applicable when the previous audit required changes.</li>
 </ul>
 
 <i>Only one command can be requested per comment.</i>
