@@ -110,7 +110,7 @@ Anyone:
         uses: github/codeql-action/analyze@v4.37.3
         with:
           category: Jenkins Security Scan
-          upload: failure-only
+          upload: never
 
       - name: Process SARIF
         run: |
